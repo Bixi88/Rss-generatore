@@ -1,502 +1,502 @@
 {
- "https://ankergames.net/game/find-the-needle": {
-  "title": "Find The Needle",
-  "image": "https://ankergames.net/uploads/poster/11-2026/find-the-needle-poster_ZR0Bp1_1794084610.jpg",
-  "first_seen": "2026-12-19T12:21:13+00:00"
- },
- "https://ankergames.net/game/scavland": {
-  "title": "Scavland",
-  "image": "https://ankergames.net/uploads/poster/09-2026/scavland-poster_2TL3K8_1789727280.jpg",
-  "first_seen": "2026-12-19T12:21:12+00:00"
- },
- "https://ankergames.net/game/powerwash-simulator-2": {
-  "title": "PowerWash Simulator 2",
-  "image": "https://ankergames.net/uploads/poster/10-2025/f7HP4nVtBe.png",
-  "first_seen": "2026-12-19T12:21:11+00:00"
- },
- "https://ankergames.net/game/restory-chill-electronics-repairs": {
-  "title": "ReStory: Chill Electronics Repairs",
-  "image": "https://ankergames.net/uploads/poster/08-2026/restory-chill-electronics-repairs-poster_imNm0V_1786080765.jpg",
-  "first_seen": "2026-12-19T12:21:10+00:00"
- },
- "https://ankergames.net/game/astroneer": {
-  "title": "ASTRONEER",
-  "image": "https://ankergames.net/uploads/poster/10-2024/aaiIb97CAG.jpg",
-  "first_seen": "2026-12-19T12:21:09+00:00"
- },
- "https://ankergames.net/game/playrooms": {
-  "title": "Playrooms",
-  "image": "https://ankergames.net/uploads/poster/11-2026/playrooms-poster_R96hg4_1795779948.jpg",
-  "first_seen": "2026-12-19T12:21:08+00:00"
- },
- "https://ankergames.net/game/am-i-nima": {
-  "title": "Am I Nima",
-  "image": "https://ankergames.net/uploads/poster/11-2026/am-i-nima-poster_byNszS_1795854739.jpg",
-  "first_seen": "2026-12-19T12:21:07+00:00"
- },
- "https://ankergames.net/game/dome-keeper": {
-  "title": "Dome Keeper",
-  "image": "https://ankergames.net/uploads/poster/02-2025/lsoYi8qVfJ.jpg",
-  "first_seen": "2026-12-19T12:21:06+00:00"
- },
- "https://ankergames.net/game/decube": {
-  "title": "DeCube",
-  "image": "https://ankergames.net/uploads/poster/12-2026/decube-poster_b6SfuX_1797248920.jpg",
-  "first_seen": "2026-12-19T12:21:05+00:00"
- },
- "https://ankergames.net/game/ghost-janitors": {
-  "title": "Ghost Janitors",
-  "image": "https://ankergames.net/uploads/poster/08-2026/ghost-janitors-poster_5XA9SL_1788169760.jpg",
-  "first_seen": "2026-12-19T12:21:04+00:00"
- },
- "https://ankergames.net/game/plateup": {
-  "title": "PlateUp!",
-  "image": "https://ankergames.net/uploads/poster/02-2025/ZftWJphcXV.jpg",
-  "first_seen": "2026-12-19T12:21:03+00:00"
- },
- "https://ankergames.net/game/sker-ritual": {
-  "title": "Sker Ritual",
-  "image": "https://ankergames.net/uploads/poster/10-2024/CEsJ7CGmD7.jpg",
-  "first_seen": "2026-12-19T12:21:02+00:00"
- },
- "https://ankergames.net/game/escape-the-backrooms": {
-  "title": "Escape the Backrooms",
-  "image": "https://ankergames.net/uploads/poster/10-2024/La83HeVh5s.jpg",
-  "first_seen": "2026-12-19T12:21:01+00:00"
- },
- "https://ankergames.net/game/in-falsus": {
-  "title": "In Falsus",
-  "image": "https://ankergames.net/uploads/poster/09-2026/in-falsus-poster_TVxNh7_1789211179.jpg",
-  "first_seen": "2026-12-19T12:21:00+00:00"
- },
- "https://ankergames.net/game/megastore-simulator": {
-  "title": "Megastore Simulator",
-  "image": "https://ankergames.net/uploads/poster/06-2026/megastore-simulator-poster_Ik3jKt_1781256246.jpg",
-  "first_seen": "2026-12-19T12:20:59+00:00"
- },
- "https://ankergames.net/game/farm-feast": {
-  "title": "Farm & Feast",
-  "image": "https://ankergames.net/uploads/poster/11-2026/farm-feast-poster_E2YhCx_1795692985.jpg",
-  "first_seen": "2026-12-19T12:20:58+00:00"
- },
- "https://ankergames.net/game/pathogenic": {
-  "title": "Pathogenic",
-  "image": "https://ankergames.net/uploads/poster/07-2026/pathogenic-poster_GS4Z5I_1784359749.jpg",
-  "first_seen": "2026-12-19T12:20:57+00:00"
- },
- "https://ankergames.net/game/diplomacy-is-not-an-option": {
-  "title": "Diplomacy Is Not An Option",
-  "image": "https://ankergames.net/uploads/poster/10-2024/Xxd6oyPYH1.jpg",
-  "first_seen": "2026-12-19T12:20:56+00:00"
- },
- "https://ankergames.net/game/waterpark-simulator": {
-  "title": "Waterpark Simulator",
-  "image": "https://ankergames.net/uploads/poster/08-2025/nALsaNixVm.jpg",
-  "first_seen": "2026-12-19T12:20:55+00:00"
- },
- "https://ankergames.net/game/wheelmates": {
-  "title": "WheelMates",
-  "image": "https://ankergames.net/uploads/poster/09-2026/wheelmates-poster_9BtGnm_1789988701.jpg",
-  "first_seen": "2026-12-19T12:20:54+00:00"
- },
- "https://ankergames.net/game/paperhead": {
-  "title": "PAPERHEAD",
-  "image": "https://ankergames.net/uploads/poster/10-2026/paperhead-poster_4lX4AX_1791655653.jpg",
-  "first_seen": "2026-12-19T12:20:53+00:00"
- },
- "https://ankergames.net/game/tavern-keeper": {
-  "title": "Tavern Keeper",
-  "image": "https://ankergames.net/uploads/poster/11-2025/RIDFsZVPzk.png",
-  "first_seen": "2026-12-19T12:20:52+00:00"
- },
- "https://ankergames.net/game/slayblade": {
-  "title": "Slayblade",
-  "image": "https://ankergames.net/uploads/poster/09-2026/slayblade-poster_WZXmy6_1788869282.jpg",
-  "first_seen": "2026-12-19T12:20:51+00:00"
- },
- "https://ankergames.net/game/aviassembly": {
-  "title": "Aviassembly",
-  "image": "https://ankergames.net/uploads/poster/04-2025/yNaf2Eicvk.jpg",
-  "first_seen": "2026-12-19T12:20:50+00:00"
- },
- "https://ankergames.net/game/tiny-aquarium-social-fishkeeping": {
-  "title": "Tiny Aquarium: Social Fishkeeping",
-  "image": "https://ankergames.net/uploads/poster/07-2025/Mx1EFbV0Rs.jpg",
-  "first_seen": "2026-12-19T12:20:49+00:00"
- },
- "https://ankergames.net/game/magical-princess": {
-  "title": "Magical Princess",
-  "image": "https://ankergames.net/uploads/poster/04-2026/magical-princess-poster_p46aYf_1777545164.jpg",
-  "first_seen": "2026-12-19T12:20:48+00:00"
- },
- "https://ankergames.net/game/denshattack": {
-  "title": "Denshattack!",
-  "image": "https://ankergames.net/uploads/poster/07-2026/denshattack-poster_611Ncq_1784801763.jpg",
-  "first_seen": "2026-12-19T12:20:47+00:00"
- },
- "https://ankergames.net/game/hela-of-mice-magic": {
-  "title": "Hela: of Mice & Magic",
-  "image": "https://ankergames.net/uploads/poster/12-2026/hela-of-mice-magic-poster_zx4TKr_1796203430.jpg",
-  "first_seen": "2026-12-19T12:20:46+00:00"
- },
- "https://ankergames.net/game/tiny-eden": {
-  "title": "Tiny Eden",
-  "image": "https://ankergames.net/uploads/poster/09-2026/tiny-eden-poster_JjbQjv_1789038874.jpg",
-  "first_seen": "2026-12-19T12:20:45+00:00"
- },
- "https://ankergames.net/game/silver-pines": {
-  "title": "Silver Pines",
-  "image": "https://ankergames.net/uploads/poster/10-2026/silver-pines-poster_ov6J6C_1791538722.jpg",
-  "first_seen": "2026-12-19T12:20:43+00:00"
- },
- "https://ankergames.net/game/transport-fever-3": {
-  "title": "Transport Fever 3",
-  "image": "https://ankergames.net/uploads/poster/09-2026/transport-fever-3-poster_3PJxIf_1790661588.jpg",
-  "first_seen": "2026-12-19T12:20:42+00:00"
- },
- "https://ankergames.net/game/the-planet-crafter": {
-  "title": "The Planet Crafter",
-  "image": "https://ankergames.net/uploads/poster/10-2024/PHC4JD6pvz.jpg",
-  "first_seen": "2026-12-19T12:20:41+00:00"
- },
- "https://ankergames.net/game/10-million-pixels": {
-  "title": "10 Million Pixels",
-  "image": "https://ankergames.net/uploads/poster/12-2026/10-million-pixels-poster_VktFB2_1796980285.jpg",
-  "first_seen": "2026-12-19T12:20:40+00:00"
- },
- "https://ankergames.net/game/anime-shop-simulator": {
-  "title": "Anime Shop Simulator",
-  "image": "https://ankergames.net/uploads/poster/09-2026/anime-shop-simulator-poster_k0xXXs_1789736421.jpg",
-  "first_seen": "2026-12-19T12:20:39+00:00"
- },
- "https://ankergames.net/game/gearsmith": {
-  "title": "GEARSMITH",
-  "image": "https://ankergames.net/uploads/poster/12-2026/gearsmith-poster_mjWJb5_1797331977.jpg",
-  "first_seen": "2026-12-19T12:20:38+00:00"
- },
- "https://ankergames.net/game/carx-drift-racing-online-2": {
-  "title": "CarX Drift Racing Online 2",
-  "image": "https://ankergames.net/uploads/poster/05-2026/carx-drift-racing-online-2-poster_RfMAyn_1778323471.jpg",
-  "first_seen": "2026-12-19T12:20:37+00:00"
- },
- "https://ankergames.net/game/white-knuckle": {
-  "title": "White Knuckle",
-  "image": "https://ankergames.net/uploads/poster/05-2026/white-knuckle-poster_pEXr8s_1778577895.jpg",
-  "first_seen": "2026-12-19T12:20:36+00:00"
- },
- "https://ankergames.net/game/quasimorph": {
-  "title": "Quasimorph",
-  "image": "https://ankergames.net/uploads/poster/08-2026/quasimorph-poster_EsJG68_1785671441.jpg",
-  "first_seen": "2026-12-19T12:20:35+00:00"
- },
- "https://ankergames.net/game/moon-sweepers": {
-  "title": "Moon Sweepers",
-  "image": "https://ankergames.net/uploads/poster/10-2026/moon-sweepers-poster_8YLq9T_1792819685.jpg",
-  "first_seen": "2026-12-19T12:20:34+00:00"
- },
- "https://ankergames.net/game/dimraeth": {
-  "title": "Dimraeth",
-  "image": "https://ankergames.net/uploads/poster/09-2026/dimraeth-poster_Hyw9e8_1789536089.jpg",
-  "first_seen": "2026-12-19T12:20:33+00:00"
- },
- "https://ankergames.net/game/lost-castle-2": {
-  "title": "Lost Castle 2",
-  "image": "https://ankergames.net/uploads/poster/09-2024/d7vJzHvL8M.jpg",
-  "first_seen": "2026-12-19T12:20:32+00:00"
- },
- "https://ankergames.net/game/all-will-fall": {
-  "title": "ALL WILL FALL",
-  "image": "https://ankergames.net/uploads/poster/04-2026/all-will-fall-poster_Q2YNsn_1775298892.jpg",
-  "first_seen": "2026-12-19T12:20:31+00:00"
- },
- "https://ankergames.net/game/frostpunk-2": {
-  "title": "Frostpunk 2",
-  "image": "https://ankergames.net/uploads/poster/10-2024/i7Sf30PcDW.jpg",
-  "first_seen": "2026-12-19T12:20:30+00:00"
- },
- "https://ankergames.net/game/nuclear-option": {
-  "title": "Nuclear Option",
-  "image": "https://ankergames.net/uploads/poster/12-2024/opIJaub2u5.png",
-  "first_seen": "2026-12-19T12:20:28+00:00"
- },
- "https://ankergames.net/game/sandcastle": {
-  "title": "Sandcastle",
-  "image": "https://ankergames.net/uploads/poster/12-2026/sandcastle-poster_KiprZ5_1797506936.jpg",
-  "first_seen": "2026-12-19T12:20:27+00:00"
- },
- "https://ankergames.net/game/bruisers-2d-boxing": {
-  "title": "Bruisers 2D Boxing",
-  "image": "https://ankergames.net/uploads/poster/10-2026/bruisers-2d-boxing-poster_u8EGyP_1793106776.jpg",
-  "first_seen": "2026-12-19T12:20:26+00:00"
- },
- "https://ankergames.net/game/safari-tv": {
-  "title": "Safari-TV",
-  "image": "https://ankergames.net/uploads/poster/11-2026/safari-tv-poster_mlm3fe_1795440279.jpg",
-  "first_seen": "2026-12-19T12:20:25+00:00"
- },
- "https://ankergames.net/game/heroes-of-might-and-magic-olden-era": {
-  "title": "Heroes of Might and Magic: Olden Era",
-  "image": "https://ankergames.net/uploads/poster/04-2026/heroes-of-might-and-magic-olden-era-poster_t44NF9_1777568232.jpg",
-  "first_seen": "2026-12-19T12:20:24+00:00"
- },
- "https://ankergames.net/game/fields-of-mistria": {
-  "title": "Fields of Mistria",
-  "image": "https://ankergames.net/uploads/poster/10-2024/Kd0ZVGCstk.jpg",
-  "first_seen": "2026-12-19T12:20:23+00:00"
- },
- "https://ankergames.net/game/turbo-dismount-2": {
-  "title": "Turbo Dismount 2",
-  "image": "https://ankergames.net/uploads/poster/03-2026/turbo-dismount-2-poster_giSxg5_1773660567.jpg",
-  "first_seen": "2026-12-19T12:20:22+00:00"
- },
- "https://ankergames.net/game/american-truck-simulator": {
-  "title": "American Truck Simulator",
-  "image": "https://ankergames.net/uploads/poster/10-2024/1XXYVCWFEc.jpg",
-  "first_seen": "2026-12-19T12:20:20+00:00"
- },
- "https://ankergames.net/game/euro-truck-simulator-2": {
-  "title": "Euro Truck Simulator 2",
-  "image": "https://ankergames.net/uploads/poster/10-2024/1EzAexgqk1.jpg",
-  "first_seen": "2026-12-19T12:20:19+00:00"
- },
- "https://ankergames.net/game/the-outer-worlds-2": {
-  "title": "The Outer Worlds 2",
-  "image": "https://ankergames.net/uploads/poster/10-2025/t2rQzjwYCf.png",
-  "first_seen": "2026-12-19T12:20:18+00:00"
- },
- "https://ankergames.net/game/broken-arrow": {
-  "title": "Broken Arrow",
-  "image": "https://ankergames.net/uploads/poster/06-2025/P4JAwBMPsL.jpg",
-  "first_seen": "2026-12-19T12:20:17+00:00"
- },
- "https://ankergames.net/game/tainted-grail-the-fall-of-avalon": {
-  "title": "Tainted Grail: The Fall of Avalon",
-  "image": "https://ankergames.net/uploads/poster/05-2025/jXIk4h45DN.jpg",
-  "first_seen": "2026-12-19T12:20:16+00:00"
- },
- "https://ankergames.net/game/star-wars-squadrons": {
-  "title": "STAR WARS: Squadrons",
-  "image": "https://ankergames.net/uploads/poster/11-2025/CzX0YOfpV7.png",
-  "first_seen": "2026-12-19T12:20:15+00:00"
- },
- "https://ankergames.net/game/shift-at-midnight": {
-  "title": "Shift At Midnight",
-  "image": "https://ankergames.net/uploads/poster/07-2026/shift-at-midnight-poster_tyCX20_1784786045.jpg",
-  "first_seen": "2026-12-19T12:20:14+00:00"
- },
- "https://ankergames.net/game/gold-mining-simulator": {
-  "title": "Gold Mining Simulator",
-  "image": "https://ankergames.net/uploads/poster/01-2025/87x0hCDOfv.jpg",
-  "first_seen": "2026-12-19T12:19:21+00:00"
- },
- "https://ankergames.net/game/professional-ship-simulator": {
-  "title": "Professional Ship Simulator",
-  "image": "https://ankergames.net/uploads/poster/09-2026/professional-ship-simulator-poster_zKLyUj_1790422924.jpg",
-  "first_seen": "2026-12-19T12:19:20+00:00"
- },
- "https://ankergames.net/game/vampire-crawlers-the-turbo-wildcard-from-vampire-survivors": {
-  "title": "Vampire Crawlers: The Turbo Wildcard from Vampire Survivors",
-  "image": "https://ankergames.net/uploads/poster/04-2026/vampire-crawlers-the-turbo-wildcard-from-vampire-s-poster_TeDeL4_1776800064.jpg",
-  "first_seen": "2026-12-19T12:19:19+00:00"
- },
- "https://ankergames.net/game/shreddead": {
-  "title": "ShredDead",
-  "image": "https://ankergames.net/uploads/poster/10-2026/shreddead-poster_LvTC0p_1793102820.jpg",
-  "first_seen": "2026-12-19T12:19:18+00:00"
- },
- "https://ankergames.net/game/hard-bullet": {
-  "title": "HARD BULLET",
-  "image": "https://ankergames.net/uploads/poster/02-2025/eQMnJ58FCc.jpg",
-  "first_seen": "2026-12-19T12:19:17+00:00"
- },
- "https://ankergames.net/game/ark-survival-ascended": {
-  "title": "ARK Survival Ascended",
-  "image": "https://ankergames.net/uploads/poster/11-2024/GXo1ega1el.jpg",
-  "first_seen": "2026-12-19T12:19:16+00:00"
- },
- "https://ankergames.net/game/pico-park-2": {
-  "title": "PICO PARK 2",
-  "image": "https://ankergames.net/uploads/poster/10-2024/K4PUtxNgbY.jpg",
-  "first_seen": "2026-12-19T12:19:15+00:00"
- },
- "https://ankergames.net/game/star-trek-voyager-across-the-unknown": {
-  "title": "Star Trek: Voyager - Across the Unknown",
-  "image": "https://ankergames.net/uploads/poster/02-2026/star-trek-voyager-across-the-unknown-poster_apRvDQ_1771478097.jpg",
-  "first_seen": "2026-12-19T12:19:14+00:00"
- },
- "https://ankergames.net/game/dice-hoarder": {
-  "title": "Dice Hoarder",
-  "image": "https://ankergames.net/uploads/poster/11-2026/dice-hoarder-poster_a56YAP_1794812753.jpg",
-  "first_seen": "2026-12-19T12:19:13+00:00"
- },
- "https://ankergames.net/game/grain-rot": {
-  "title": "GRAIN ROT",
-  "image": "https://ankergames.net/uploads/poster/08-2026/grain-rot-poster_vEZbWB_1786358281.jpg",
-  "first_seen": "2026-12-19T12:19:12+00:00"
- },
- "https://ankergames.net/game/le-mans-ultimate": {
-  "title": "Le Mans Ultimate",
-  "image": "https://ankergames.net/uploads/poster/11-2024/YqOyiZcbLA.jpg",
-  "first_seen": "2026-12-19T12:19:11+00:00"
- },
- "https://ankergames.net/game/kovaak-s": {
-  "title": "KovaaK's",
-  "image": "https://ankergames.net/uploads/poster/11-2026/kovaaks-poster_4la8Q1_1793917220.jpg",
-  "first_seen": "2026-12-19T12:19:10+00:00"
- },
- "https://ankergames.net/game/antivirus-survivors-2003-professional": {
-  "title": "Antivirus Survivors 2003 Professional",
-  "image": "https://ankergames.net/uploads/poster/10-2026/antivirus-survivors-2003-professional-poster_ls5Ihb_1790942008.jpg",
-  "first_seen": "2026-12-19T12:19:09+00:00"
- },
- "https://ankergames.net/game/door-kickers-2-task-force-north": {
-  "title": "Door Kickers 2 Task Force North",
-  "image": "https://ankergames.net/uploads/poster/02-2025/CWamMzYzxv.jpg",
-  "first_seen": "2026-12-19T12:19:08+00:00"
- },
- "https://ankergames.net/game/stellaris": {
-  "title": "Stellaris",
-  "image": "https://ankergames.net/uploads/poster/05-2025/0mpsiFhV8b.jpg",
-  "first_seen": "2026-12-19T12:19:07+00:00"
- },
- "https://ankergames.net/game/norse-oath-of-blood": {
-  "title": "NORSE: Oath of Blood",
-  "image": "https://ankergames.net/uploads/poster/02-2026/norse-oath-of-blood-poster_chfgOo_1771414777.jpg",
-  "first_seen": "2026-12-19T12:19:06+00:00"
- },
- "https://ankergames.net/game/car-dealer-simulator": {
-  "title": "Car Dealer Simulator",
-  "image": "https://ankergames.net/uploads/poster/05-2025/x9npI8mJzE.jpg",
-  "first_seen": "2026-12-19T12:19:05+00:00"
- },
- "https://ankergames.net/game/the-spell-brigade": {
-  "title": "The Spell Brigade",
-  "image": "https://ankergames.net/uploads/poster/03-2025/GHCbhTqQqf.jpg",
-  "first_seen": "2026-12-19T12:19:04+00:00"
- },
- "https://ankergames.net/game/the-long-dark": {
-  "title": "The Long Dark",
-  "image": "https://ankergames.net/uploads/poster/04-2025/CU9Mrs13eS.jpg",
-  "first_seen": "2026-12-19T12:19:03+00:00"
- },
- "https://ankergames.net/game/reanimal": {
-  "title": "REANIMAL",
-  "image": "https://ankergames.net/uploads/poster/02-2026/reanimal-poster_GcswsR_1770999675.jpg",
-  "first_seen": "2026-12-19T12:19:02+00:00"
- },
- "https://ankergames.net/game/the-elder-scrolls-iv-oblivion-goty": {
-  "title": "The Elder Scrolls IV Oblivion GOTY",
-  "image": "https://ankergames.net/uploads/poster/02-2025/mrtki1DnrY.png",
-  "first_seen": "2026-12-19T12:19:01+00:00"
- },
- "https://ankergames.net/game/nivalis-nights": {
-  "title": "Nivalis Nights",
-  "image": "https://ankergames.net/uploads/poster/09-2026/nivalis-nights-poster_74lpKQ_1790661731.jpg",
-  "first_seen": "2026-12-19T12:19:00+00:00"
- },
- "https://ankergames.net/game/chained-together": {
-  "title": "Chained Together",
-  "image": "https://ankergames.net/uploads/poster/09-2024/Z2Shlmc2ER.jpg",
-  "first_seen": "2026-12-19T12:18:59+00:00"
- },
- "https://ankergames.net/game/sulfur": {
-  "title": "SULFUR",
-  "image": "https://ankergames.net/uploads/poster/07-2026/sulfur-poster_67EfzA_1783324195.jpg",
-  "first_seen": "2026-12-19T12:18:58+00:00"
- },
- "https://ankergames.net/game/stage-tour": {
-  "title": "STAGE TOUR",
-  "image": "https://ankergames.net/uploads/poster/12-2026/stage-tour-poster_FbzemP_1796980234.jpg",
-  "first_seen": "2026-12-19T12:18:57+00:00"
- },
- "https://ankergames.net/game/bus-simulator-27": {
-  "title": "Bus Simulator 27",
-  "image": "https://ankergames.net/uploads/poster/09-2026/bus-simulator-27-poster_wRyz64_1790419461.jpg",
-  "first_seen": "2026-12-19T12:18:55+00:00"
- },
- "https://ankergames.net/game/aliens-fireteam-elite-2": {
-  "title": "Aliens: Fireteam Elite 2",
-  "image": "https://ankergames.net/uploads/poster/08-2026/aliens-fireteam-elite-2-poster_fXxMe5_1787723970.jpg",
-  "first_seen": "2026-12-19T12:18:54+00:00"
- },
- "https://ankergames.net/game/the-blood-of-dawnwalker": {
-  "title": "The Blood of Dawnwalker",
-  "image": "https://ankergames.net/uploads/poster/09-2026/the-blood-of-dawnwalker-poster_6OFtop_1788414212.jpg",
-  "first_seen": "2026-12-19T12:18:53+00:00"
- },
- "https://ankergames.net/game/queens-domain": {
-  "title": "Queen's Domain",
-  "image": "https://ankergames.net/uploads/poster/10-2026/queens-domain-poster_A8boAj_1793450423.jpg",
-  "first_seen": "2026-12-19T12:18:52+00:00"
- },
- "https://ankergames.net/game/probably-stolen-cyberpunk-shopkeeper-sim": {
-  "title": "Probably Stolen - Cyberpunk Shopkeeper Sim",
-  "image": "https://ankergames.net/uploads/poster/10-2026/probably-stolen-cyberpunk-shopkeeper-sim-poster_qT7Wee_1793207894.jpg",
-  "first_seen": "2026-12-19T12:18:51+00:00"
- },
- "https://ankergames.net/game/my-winter-car": {
-  "title": "My Winter Car",
-  "image": "https://ankergames.net/uploads/poster/12-2025/vCF4vcRdzl.png",
-  "first_seen": "2026-12-19T12:18:50+00:00"
- },
- "https://ankergames.net/game/riders-republic": {
-  "title": "Riders Republic",
-  "image": "https://ankergames.net/uploads/poster/02-2025/0M6wzKkt2Q.jpg",
-  "first_seen": "2026-12-19T12:18:49+00:00"
- },
- "https://ankergames.net/game/starrupture": {
-  "title": "StarRupture",
-  "image": "https://ankergames.net/uploads/poster/01-2026/g84en7LV26.png",
-  "first_seen": "2026-12-19T12:18:46+00:00"
- },
- "https://ankergames.net/game/good-pizza-great-pizza": {
-  "title": "Good Pizza Great Pizza",
-  "image": "https://ankergames.net/uploads/poster/01-2025/QyXkuyAUOW.jpg",
-  "first_seen": "2026-12-19T12:18:45+00:00"
- },
- "https://ankergames.net/game/drug-dealer-simulator-2": {
-  "title": "Drug Dealer Simulator 2",
-  "image": "https://ankergames.net/uploads/poster/10-2024/TyHKlaCGTA.jpg",
-  "first_seen": "2026-12-19T12:18:44+00:00"
- },
- "https://ankergames.net/game/for-the-king-ii": {
-  "title": "For The King II",
-  "image": "https://ankergames.net/uploads/poster/11-2024/lSSG62ZXDM.jpg",
-  "first_seen": "2026-12-19T12:18:43+00:00"
- },
- "https://ankergames.net/game/everwind": {
-  "title": "Everwind",
-  "image": "https://ankergames.net/uploads/poster/03-2026/everwind-poster_8XVI2U_1773830540.jpg",
-  "first_seen": "2026-12-19T12:18:42+00:00"
- },
- "https://ankergames.net/game/vampire-survivors": {
-  "title": "Vampire Survivors",
-  "image": "https://ankergames.net/uploads/poster/10-2024/3bGDyB8Ndj.jpg",
-  "first_seen": "2026-12-19T12:18:41+00:00"
- },
- "https://ankergames.net/game/woodo": {
-  "title": "Woodo",
-  "image": "https://ankergames.net/uploads/poster/10-2026/woodo-poster_4q5PRW_1790857353.jpg",
-  "first_seen": "2026-12-19T12:18:40+00:00"
- },
- "https://ankergames.net/game/zed-zone": {
-  "title": "ZED ZONE",
-  "image": "https://ankergames.net/uploads/poster/11-2026/zed-zone-poster_GdgKKt_1794204772.jpg",
-  "first_seen": "2026-12-19T12:18:39+00:00"
- },
- "https://ankergames.net/game/dreadmoor": {
-  "title": "DREADMOOR",
-  "image": "https://ankergames.net/uploads/poster/11-2026/dreadmoor-poster_IUeIlY_1794254165.jpg",
-  "first_seen": "2026-12-19T12:18:38+00:00"
- },
- "https://ankergames.net/game/house-flipper-2": {
-  "title": "House Flipper 2",
-  "image": "https://ankergames.net/uploads/poster/10-2024/cedlkCWFuh.jpg",
-  "first_seen": "2026-12-19T12:18:37+00:00"
- },
- "https://ankergames.net/game/mimic-party": {
-  "title": "Mimic Party",
-  "image": "https://ankergames.net/uploads/poster/09-2026/mimic-party-poster_cwkxCd_1789554907.jpg",
-  "first_seen": "2026-12-19T12:18:32+00:00"
+ "https://ankergames.net/game/my-hero-academia-all-s-justice": {
+  "title": "MY HERO ACADEMIA: All’s Justice",
+  "image": "https://ankergames.net/uploads/poster/02-2026/my-hero-academia-alls-justice-poster_1AQvtt_1770632741.jpg",
+  "first_seen": "2026-12-19T21:25:25+00:00"
+ },
+ "https://ankergames.net/game/phasmophobia": {
+  "title": "Phasmophobia",
+  "image": "https://ankergames.net/uploads/poster/10-2024/t9phU6S7JF.jpg",
+  "first_seen": "2026-12-19T21:25:24+00:00"
+ },
+ "https://ankergames.net/game/police-chief-simulator": {
+  "title": "Police Chief Simulator",
+  "image": "https://ankergames.net/uploads/poster/09-2026/police-chief-simulator-poster_R7DS8Z_1789795856.jpg",
+  "first_seen": "2026-12-19T21:25:23+00:00"
+ },
+ "https://ankergames.net/game/legend-of-defenders": {
+  "title": "Legend of Defenders",
+  "image": "https://ankergames.net/uploads/poster/11-2026/legend-of-defenders-poster_mUxBWg_1793685107.jpg",
+  "first_seen": "2026-12-19T21:24:53+00:00"
+ },
+ "https://ankergames.net/game/zero-sievert": {
+  "title": "ZERO Sievert",
+  "image": "https://ankergames.net/uploads/poster/06-2026/zero-sievert-poster_txN6q3_1781168018.jpg",
+  "first_seen": "2026-12-19T21:24:38+00:00"
+ },
+ "https://ankergames.net/game/quadrillion-carrots": {
+  "title": "Quadrillion Carrots",
+  "image": "https://ankergames.net/uploads/poster/12-2026/quadrillion-carrots-poster_DpymlR_1796367154.jpg",
+  "first_seen": "2026-12-19T21:24:30+00:00"
+ },
+ "https://ankergames.net/game/runescape-dragonwilds": {
+  "title": "RuneScape: Dragonwilds",
+  "image": "https://ankergames.net/uploads/poster/04-2025/1hfAh5U3PL.jpg",
+  "first_seen": "2026-12-19T21:24:22+00:00"
+ },
+ "https://ankergames.net/game/rebellion-godsoul-awakening": {
+  "title": "Rebellion GODSOUL: Awakening",
+  "image": "https://ankergames.net/uploads/poster/05-2025/aSqhHscOWt.jpg",
+  "first_seen": "2026-12-19T21:24:21+00:00"
+ },
+ "https://ankergames.net/game/hot-wheels-infinite-rush": {
+  "title": "HOT WHEELS Infinite Rush",
+  "image": "https://ankergames.net/uploads/poster/09-2026/hot-wheels-infinite-rush-poster_TDl1AF_1789053662.jpg",
+  "first_seen": "2026-12-19T21:24:20+00:00"
+ },
+ "https://ankergames.net/game/endless-legend-2": {
+  "title": "ENDLESS Legend 2",
+  "image": "https://ankergames.net/uploads/poster/09-2025/hnDeU9bJ3H.png",
+  "first_seen": "2026-12-19T21:24:19+00:00"
+ },
+ "https://ankergames.net/game/enshrouded": {
+  "title": "Enshrouded",
+  "image": "https://ankergames.net/uploads/poster/11-2024/oaNWFqvno7.jpg",
+  "first_seen": "2026-12-19T21:24:18+00:00"
+ },
+ "https://ankergames.net/game/conan-exiles": {
+  "title": "Conan Exiles Enhanced",
+  "image": "https://ankergames.net/uploads/poster/10-2025/E2ulbf3tSq.png",
+  "first_seen": "2026-12-19T21:24:17+00:00"
+ },
+ "https://ankergames.net/game/soulmask": {
+  "title": "Soulmask",
+  "image": "https://ankergames.net/uploads/poster/10-2024/axYOi8nJNT.jpg",
+  "first_seen": "2026-12-19T21:24:16+00:00"
+ },
+ "https://ankergames.net/game/back-to-the-dawn": {
+  "title": "Back to the Dawn",
+  "image": "https://ankergames.net/uploads/poster/07-2025/9gp0yS2Pfh.png",
+  "first_seen": "2026-12-19T21:24:15+00:00"
+ },
+ "https://ankergames.net/game/scale-the-depths": {
+  "title": "Scale the Depths",
+  "image": "https://ankergames.net/uploads/poster/06-2026/scale-the-depths-poster_kockHt_1781948147.jpg",
+  "first_seen": "2026-12-19T21:24:14+00:00"
+ },
+ "https://ankergames.net/game/stupid-never-dies": {
+  "title": "Stupid Never Dies",
+  "image": "https://ankergames.net/uploads/poster/10-2026/stupid-never-dies-poster_ah0Opn_1792493489.jpg",
+  "first_seen": "2026-12-19T21:24:13+00:00"
+ },
+ "https://ankergames.net/game/chop-chop-inc": {
+  "title": "Chop Chop Inc.",
+  "image": "https://ankergames.net/uploads/poster/08-2026/chop-chop-inc-poster_dmT3gD_1786530752.jpg",
+  "first_seen": "2026-12-19T21:24:12+00:00"
+ },
+ "https://ankergames.net/game/darkest-dungeon": {
+  "title": "Darkest Dungeon",
+  "image": "https://ankergames.net/uploads/poster/07-2025/MYeHjDJWsW.jpg",
+  "first_seen": "2026-12-19T21:24:11+00:00"
+ },
+ "https://ankergames.net/game/zombies-arent-real": {
+  "title": "Zombies Aren't Real",
+  "image": "https://ankergames.net/uploads/poster/11-2026/zombies-arent-real-poster_1wThuC_1794759395.jpg",
+  "first_seen": "2026-12-19T21:24:10+00:00"
+ },
+ "https://ankergames.net/game/pronoun-palace": {
+  "title": "Pronoun Palace",
+  "image": "https://ankergames.net/uploads/poster/10-2026/pronoun-palace-poster_0baVzH_1791028084.jpg",
+  "first_seen": "2026-12-19T21:24:09+00:00"
+ },
+ "https://ankergames.net/game/storage-hunter-simulator": {
+  "title": "Storage Hunter Simulator",
+  "image": "https://ankergames.net/uploads/poster/09-2026/storage-hunter-simulator-poster_eX2oFQ_1788608108.jpg",
+  "first_seen": "2026-12-19T21:24:08+00:00"
+ },
+ "https://ankergames.net/game/luma-island": {
+  "title": "Luma Island",
+  "image": "https://ankergames.net/uploads/poster/11-2024/1fwa6iGDLO.jpg",
+  "first_seen": "2026-12-19T21:24:07+00:00"
+ },
+ "https://ankergames.net/game/speedrunners-2-king-of-speed": {
+  "title": "SpeedRunners 2: King of Speed",
+  "image": "https://ankergames.net/uploads/poster/09-2026/speedrunners-2-king-of-speed-poster_t34EaW_1788512235.jpg",
+  "first_seen": "2026-12-19T21:24:06+00:00"
+ },
+ "https://ankergames.net/game/backyard-baseball": {
+  "title": "Backyard Baseball",
+  "image": "https://ankergames.net/uploads/poster/07-2026/backyard-baseball-poster_Wc0ITh_1783935135.jpg",
+  "first_seen": "2026-12-19T21:24:05+00:00"
+ },
+ "https://ankergames.net/game/suzerain": {
+  "title": "Suzerain",
+  "image": "https://ankergames.net/uploads/poster/10-2024/7b75AV8PEV.jpg",
+  "first_seen": "2026-12-19T21:24:04+00:00"
+ },
+ "https://ankergames.net/game/melvor-idle-2-a-runescape-adventure": {
+  "title": "Melvor Idle 2: A RuneScape Adventure",
+  "image": "https://ankergames.net/uploads/poster/11-2026/melvor-idle-2-a-runescape-adventure-poster_YuBpfF_1794920151.jpg",
+  "first_seen": "2026-12-19T21:24:03+00:00"
+ },
+ "https://ankergames.net/game/what-the-car": {
+  "title": "WHAT THE CAR?",
+  "image": "https://ankergames.net/uploads/poster/10-2024/tbnzmaqMkl.jpg",
+  "first_seen": "2026-12-19T21:24:02+00:00"
+ },
+ "https://ankergames.net/game/gorn-2": {
+  "title": "GORN 2",
+  "image": "https://ankergames.net/uploads/poster/04-2025/RE0ayxCK2G.jpg",
+  "first_seen": "2026-12-19T21:24:01+00:00"
+ },
+ "https://ankergames.net/game/high-on-life-2": {
+  "title": "High On Life 2",
+  "image": "https://ankergames.net/uploads/poster/02-2026/high-on-life-2-poster_YpTHh2_1771847135.jpg",
+  "first_seen": "2026-12-19T21:24:00+00:00"
+ },
+ "https://ankergames.net/game/beamng-drive": {
+  "title": "BeamNG.drive",
+  "image": "https://ankergames.net/uploads/poster/10-2024/2fVIqsnNps.jpg",
+  "first_seen": "2026-12-19T21:23:59+00:00"
+ },
+ "https://ankergames.net/game/9-days": {
+  "title": "9 Days",
+  "image": "https://ankergames.net/uploads/poster/06-2026/9-days-poster_IFjC9O_1781947928.jpg",
+  "first_seen": "2026-12-19T21:23:58+00:00"
+ },
+ "https://ankergames.net/game/machinarium": {
+  "title": "Machinarium",
+  "image": "https://ankergames.net/uploads/poster/09-2026/machinarium-poster_m4sHVu_1789039880.jpg",
+  "first_seen": "2026-12-19T21:23:57+00:00"
+ },
+ "https://ankergames.net/game/lay-of-the-land": {
+  "title": "Lay of the Land",
+  "image": "https://ankergames.net/uploads/poster/08-2026/lay-of-the-land-poster_bgFx49_1787396680.jpg",
+  "first_seen": "2026-12-19T21:23:56+00:00"
+ },
+ "https://ankergames.net/game/wartales": {
+  "title": "Wartales",
+  "image": "https://ankergames.net/uploads/poster/01-2025/szSOstxUNZ.jpg",
+  "first_seen": "2026-12-19T21:23:55+00:00"
+ },
+ "https://ankergames.net/game/rubinite": {
+  "title": "Rubinite",
+  "image": "https://ankergames.net/uploads/poster/09-2026/rubinite-poster_cBS0rK_1790421294.jpg",
+  "first_seen": "2026-12-19T21:23:54+00:00"
+ },
+ "https://ankergames.net/game/mouse-x": {
+  "title": "Mouse X",
+  "image": "https://ankergames.net/uploads/poster/08-2026/mouse-x-poster_78UzGF_1787745378.jpg",
+  "first_seen": "2026-12-19T21:23:53+00:00"
+ },
+ "https://ankergames.net/game/sir-we-have-an-orc-problem": {
+  "title": "Sir, We Have an Orc Problem",
+  "image": "https://ankergames.net/uploads/poster/07-2026/sir-we-have-an-orc-problem-poster_yuMLIQ_1785325365.jpg",
+  "first_seen": "2026-12-19T21:23:52+00:00"
+ },
+ "https://ankergames.net/game/silent-hill-townfall": {
+  "title": "SILENT HILL: Townfall",
+  "image": "https://ankergames.net/uploads/poster/09-2026/silent-hill-townfall-poster_DPvpdb_1790058614.jpg",
+  "first_seen": "2026-12-19T21:23:51+00:00"
+ },
+ "https://ankergames.net/game/thomas-friends-wonders-of-sodor": {
+  "title": "Thomas & Friends Wonders of Sodor",
+  "image": "https://ankergames.net/uploads/poster/07-2026/thomas-friends-wonders-of-sodor-poster_n38E2E_1784631373.jpg",
+  "first_seen": "2026-12-19T21:23:50+00:00"
+ },
+ "https://ankergames.net/game/jump-space": {
+  "title": "Jump Space",
+  "image": "https://ankergames.net/uploads/poster/09-2025/gI5aEpt7MX.png",
+  "first_seen": "2026-12-19T21:23:49+00:00"
+ },
+ "https://ankergames.net/game/warhammer-40-000-rogue-trader": {
+  "title": "Warhammer 40,000: Rogue Trader",
+  "image": "https://ankergames.net/uploads/poster/06-2025/53AVDC7N3e.png",
+  "first_seen": "2026-12-19T21:23:48+00:00"
+ },
+ "https://ankergames.net/game/potato-please": {
+  "title": "Potato Please",
+  "image": "https://ankergames.net/uploads/poster/11-2026/potato-please-poster_vWKred_1793867290.jpg",
+  "first_seen": "2026-12-19T21:23:47+00:00"
+ },
+ "https://ankergames.net/game/warhammer-survivors": {
+  "title": "Warhammer Survivors",
+  "image": "https://ankergames.net/uploads/poster/11-2026/warhammer-survivors-poster_5FPU7q_1794308478.jpg",
+  "first_seen": "2026-12-19T21:23:46+00:00"
+ },
+ "https://ankergames.net/game/tears-of-metal": {
+  "title": "Tears of Metal",
+  "image": "https://ankergames.net/uploads/poster/07-2026/tears-of-metal-poster_tsX4g3_1784797259.jpg",
+  "first_seen": "2026-12-19T21:23:45+00:00"
+ },
+ "https://ankergames.net/game/mortal-kombat-11": {
+  "title": "Mortal Kombat 11",
+  "image": "https://ankergames.net/uploads/poster/01-2025/qGhAuTQh8I.jpg",
+  "first_seen": "2026-12-19T21:23:44+00:00"
+ },
+ "https://ankergames.net/game/assetto-corsa-evo": {
+  "title": "Assetto Corsa EVO",
+  "image": "https://ankergames.net/uploads/poster/01-2025/GM0ZfAlJwt.jpg",
+  "first_seen": "2026-12-19T21:23:43+00:00"
+ },
+ "https://ankergames.net/game/lords-of-the-fallen": {
+  "title": "Lords of the Fallen",
+  "image": "https://ankergames.net/uploads/poster/11-2024/uTr4QobYzd.jpg",
+  "first_seen": "2026-12-19T21:23:42+00:00"
+ },
+ "https://ankergames.net/game/age-of-mythology-retold": {
+  "title": "Age of Mythology: Retold",
+  "image": "https://ankergames.net/uploads/poster/10-2024/SIVO9kHIq3.jpg",
+  "first_seen": "2026-12-19T21:23:41+00:00"
+ },
+ "https://ankergames.net/game/the-king-is-watching": {
+  "title": "The King is Watching",
+  "image": "https://ankergames.net/uploads/poster/07-2025/lxFKREddHD.png",
+  "first_seen": "2026-12-19T21:23:40+00:00"
+ },
+ "https://ankergames.net/game/trailmakers": {
+  "title": "Trailmakers",
+  "image": "https://ankergames.net/uploads/poster/05-2026/trailmakers-poster_B4pKMC_1778492902.jpg",
+  "first_seen": "2026-12-19T21:23:39+00:00"
+ },
+ "https://ankergames.net/game/crusader-kings-iii": {
+  "title": "Crusader Kings III",
+  "image": "https://ankergames.net/uploads/poster/10-2024/iqOGB6BcOI.jpg",
+  "first_seen": "2026-12-19T21:23:38+00:00"
+ },
+ "https://ankergames.net/game/beat-saber": {
+  "title": "Beat Saber",
+  "image": "https://ankergames.net/uploads/poster/11-2024/oQ9jlv18D3.jpg",
+  "first_seen": "2026-12-19T21:23:37+00:00"
+ },
+ "https://ankergames.net/game/dark-souls-ii": {
+  "title": "Dark Souls II",
+  "image": "https://ankergames.net/uploads/poster/01-2025/QHV8CM6zfF.jpg",
+  "first_seen": "2026-12-19T21:23:36+00:00"
+ },
+ "https://ankergames.net/game/the-house-always-wins": {
+  "title": "The House Always Wins",
+  "image": "https://ankergames.net/uploads/poster/07-2026/the-house-always-wins-poster_t1aWzo_1784705711.jpg",
+  "first_seen": "2026-12-19T21:23:35+00:00"
+ },
+ "https://ankergames.net/game/wallpaper-engine": {
+  "title": "Wallpaper Engine",
+  "image": "https://ankergames.net/uploads/poster/09-2024/oG4GyCUb1h.png",
+  "first_seen": "2026-12-19T21:23:34+00:00"
+ },
+ "https://ankergames.net/game/liftoff-fpv-drone-racing": {
+  "title": "Liftoff: FPV Drone Racing",
+  "image": "https://ankergames.net/uploads/poster/06-2026/liftoff-fpv-drone-racing-poster_6hrQv4_1780747928.jpg",
+  "first_seen": "2026-12-19T21:23:33+00:00"
+ },
+ "https://ankergames.net/game/bellwright": {
+  "title": "Bellwright",
+  "image": "https://ankergames.net/uploads/poster/06-2026/bellwright-poster_Me3Z7T_1781523820.jpg",
+  "first_seen": "2026-12-19T21:23:32+00:00"
+ },
+ "https://ankergames.net/game/subnautica-2": {
+  "title": "Subnautica 2",
+  "image": "https://ankergames.net/uploads/poster/05-2026/subnautica-2-poster_wIx8hD_1778599305.jpg",
+  "first_seen": "2026-12-19T21:23:31+00:00"
+ },
+ "https://ankergames.net/game/bioshock-remastered": {
+  "title": "Bioshock Remastered",
+  "image": "https://ankergames.net/uploads/poster/06-2025/fxs0Lffjgv.jpg",
+  "first_seen": "2026-12-19T21:23:05+00:00"
+ },
+ "https://ankergames.net/game/baldurs-gate-3": {
+  "title": "Baldur’s Gate 3",
+  "image": "https://ankergames.net/uploads/poster/10-2024/rN3S6S4JUa.jpg",
+  "first_seen": "2026-12-19T21:22:57+00:00"
+ },
+ "https://ankergames.net/game/super-fantasy-kingdom": {
+  "title": "Super Fantasy Kingdom",
+  "image": "https://ankergames.net/uploads/poster/10-2025/yLZ6QpXyJG.png",
+  "first_seen": "2026-12-19T21:22:56+00:00"
+ },
+ "https://ankergames.net/game/shapez-2": {
+  "title": "Shapez 2",
+  "image": "https://ankergames.net/uploads/poster/10-2024/QRAIBHxImP.jpg",
+  "first_seen": "2026-12-19T21:22:45+00:00"
+ },
+ "https://ankergames.net/game/foundation": {
+  "title": "Foundation",
+  "image": "https://ankergames.net/uploads/poster/02-2026/foundation-poster_Fq9ucg_1771846462.jpg",
+  "first_seen": "2026-12-19T21:22:44+00:00"
+ },
+ "https://ankergames.net/game/magicraft": {
+  "title": "Magicraft",
+  "image": "https://ankergames.net/uploads/poster/11-2024/tliZIs4gxt.jpg",
+  "first_seen": "2026-12-19T21:22:43+00:00"
+ },
+ "https://ankergames.net/game/hoop-land": {
+  "title": "Hoop Land",
+  "image": "https://ankergames.net/uploads/poster/12-2025/h6tLHIJKDa.png",
+  "first_seen": "2026-12-19T21:22:42+00:00"
+ },
+ "https://ankergames.net/game/dying-light-2-stay-human": {
+  "title": "Dying Light 2 Stay Human",
+  "image": "https://ankergames.net/uploads/poster/10-2024/50YyX7FOl1.jpg",
+  "first_seen": "2026-12-19T21:22:40+00:00"
+ },
+ "https://ankergames.net/game/7-days-to-die": {
+  "title": "7 Days To Die",
+  "image": "https://ankergames.net/uploads/poster/09-2024/nmecGwW1no.jpg",
+  "first_seen": "2026-12-19T21:22:39+00:00"
+ },
+ "https://ankergames.net/game/mechwarrior-5-mercenaries": {
+  "title": "MechWarrior 5: Mercenaries",
+  "image": "https://ankergames.net/uploads/poster/09-2025/9dvGZ4LGi2.png",
+  "first_seen": "2026-12-19T21:22:38+00:00"
+ },
+ "https://ankergames.net/game/sledding-game": {
+  "title": "Sledding Game",
+  "image": "https://ankergames.net/uploads/poster/05-2026/sledding-game-poster_TLi6hH_1778523594.jpg",
+  "first_seen": "2026-12-19T21:22:37+00:00"
+ },
+ "https://ankergames.net/game/another-eden-begins": {
+  "title": "Another Eden Begins",
+  "image": "https://ankergames.net/uploads/poster/09-2026/another-eden-begins-poster_yoI43y_1790336112.jpg",
+  "first_seen": "2026-12-19T21:22:36+00:00"
+ },
+ "https://ankergames.net/game/lego-party": {
+  "title": "LEGO Party",
+  "image": "https://ankergames.net/uploads/poster/05-2026/lego-party-poster_mpRn0p_1777630210.jpg",
+  "first_seen": "2026-12-19T21:22:35+00:00"
+ },
+ "https://ankergames.net/game/castlevania-belmonts-curse": {
+  "title": "Castlevania: Belmont's Curse",
+  "image": "https://ankergames.net/uploads/poster/10-2026/castlevania-belmonts-curse-poster_u7HIDg_1792041988.jpg",
+  "first_seen": "2026-12-19T21:22:34+00:00"
+ },
+ "https://ankergames.net/game/esports-manager-2026": {
+  "title": "Esports Manager 2026",
+  "image": "https://ankergames.net/uploads/poster/07-2026/esports-manager-2026-poster_n9fT57_1783410836.jpg",
+  "first_seen": "2026-12-19T21:22:33+00:00"
+ },
+ "https://ankergames.net/game/chrono-gear-warden-of-time": {
+  "title": "Chrono Gear: Warden of Time",
+  "image": "https://ankergames.net/uploads/poster/03-2026/ZIK3Tt8Nb8.png",
+  "first_seen": "2026-12-19T21:22:32+00:00"
+ },
+ "https://ankergames.net/game/menace": {
+  "title": "MENACE",
+  "image": "https://ankergames.net/uploads/poster/02-2026/RoD6pkJvNP.png",
+  "first_seen": "2026-12-19T21:22:31+00:00"
+ },
+ "https://ankergames.net/game/global-rescue": {
+  "title": "Global Rescue",
+  "image": "https://ankergames.net/uploads/poster/04-2026/global-rescue-poster_tyq7UH_1777356345.jpg",
+  "first_seen": "2026-12-19T21:22:30+00:00"
+ },
+ "https://ankergames.net/game/no-asteroids": {
+  "title": "No Asteroids",
+  "image": "https://ankergames.net/uploads/poster/11-2026/no-asteroids-poster_C7ZMjd_1795583851.jpg",
+  "first_seen": "2026-12-19T21:22:29+00:00"
+ },
+ "https://ankergames.net/game/ratatan": {
+  "title": "Ratatan",
+  "image": "https://ankergames.net/uploads/poster/09-2025/DX83mwaKeP.png",
+  "first_seen": "2026-12-19T21:22:28+00:00"
+ },
+ "https://ankergames.net/game/mortal-shell-ii": {
+  "title": "Mortal Shell II",
+  "image": "https://ankergames.net/uploads/poster/08-2026/mortal-shell-ii-poster_TLQJN8_1786989688.jpg",
+  "first_seen": "2026-12-19T21:22:27+00:00"
+ },
+ "https://ankergames.net/game/the-witchs-bakery": {
+  "title": "The Witch's Bakery",
+  "image": "https://ankergames.net/uploads/poster/10-2026/the-witchs-bakery-poster_uWjqgv_1793354831.jpg",
+  "first_seen": "2026-12-19T21:22:26+00:00"
+ },
+ "https://ankergames.net/game/medieval-dynasty": {
+  "title": "Medieval Dynasty",
+  "image": "https://ankergames.net/uploads/poster/02-2026/medieval-dynasty-poster_8T3wbA_1771065911.jpg",
+  "first_seen": "2026-12-19T21:22:25+00:00"
+ },
+ "https://ankergames.net/game/bioshock-infinite": {
+  "title": "BioShock Infinite",
+  "image": "https://ankergames.net/uploads/poster/10-2024/Oijd6oVlVd.jpg",
+  "first_seen": "2026-12-19T21:22:24+00:00"
+ },
+ "https://ankergames.net/game/dungeonbound": {
+  "title": "Dungeonbound",
+  "image": "https://ankergames.net/uploads/poster/11-2026/dungeonbound-poster_dDHkT1_1794859267.jpg",
+  "first_seen": "2026-12-19T21:22:23+00:00"
+ },
+ "https://ankergames.net/game/deep-rock-galactic": {
+  "title": "Deep Rock Galactic",
+  "image": "https://ankergames.net/uploads/poster/10-2024/djnERlnlab.jpg",
+  "first_seen": "2026-12-19T21:22:22+00:00"
+ },
+ "https://ankergames.net/game/bioshock-2-remastered": {
+  "title": "BioShock 2 Remastered",
+  "image": "https://ankergames.net/uploads/poster/05-2026/bioshock-2-poster_v3ruak_1779350415.jpg",
+  "first_seen": "2026-12-19T21:22:21+00:00"
+ },
+ "https://ankergames.net/game/alchemy-factory": {
+  "title": "Alchemy Factory",
+  "image": "https://ankergames.net/uploads/poster/01-2026/SgkBLyyAse.png",
+  "first_seen": "2026-12-19T21:22:20+00:00"
+ },
+ "https://ankergames.net/game/hozy": {
+  "title": "Hozy",
+  "image": "https://ankergames.net/uploads/poster/04-2026/hozy-poster_CFVTJE_1775042252.jpg",
+  "first_seen": "2026-12-19T21:22:19+00:00"
+ },
+ "https://ankergames.net/game/grind-survivors": {
+  "title": "Grind Survivors",
+  "image": "https://ankergames.net/uploads/poster/03-2026/grind-survivors-poster_5HAusc_1773727328.jpg",
+  "first_seen": "2026-12-19T21:22:18+00:00"
+ },
+ "https://ankergames.net/game/hollywood-animal": {
+  "title": "Hollywood Animal",
+  "image": "https://ankergames.net/uploads/poster/04-2025/jUyHRIUZWP.jpg",
+  "first_seen": "2026-12-19T21:22:17+00:00"
+ },
+ "https://ankergames.net/game/placid-plastic-duck-simulator": {
+  "title": "Placid Plastic Duck Simulator",
+  "image": "https://ankergames.net/uploads/poster/10-2024/0oubh3aY2r.jpg",
+  "first_seen": "2026-12-19T21:22:16+00:00"
+ },
+ "https://ankergames.net/game/igtap-an-incremental-game-thats-also-a-platformer": {
+  "title": "IGTAP: an Incremental Game That's Also a Platformer",
+  "image": "https://ankergames.net/uploads/poster/09-2026/igtap-an-incremental-game-thats-also-a-platformer-poster_E17pXr_1790075185.jpg",
+  "first_seen": "2026-12-19T21:22:15+00:00"
+ },
+ "https://ankergames.net/game/dreamworks-shrek-2-remastered": {
+  "title": "DreamWorks Shrek 2 Remastered",
+  "image": "https://ankergames.net/uploads/poster/11-2026/dreamworks-shrek-2-poster_wrHYeO_1794382479.jpg",
+  "first_seen": "2026-12-19T21:22:14+00:00"
+ },
+ "https://ankergames.net/game/professor-layton-and-the-new-world-of-steam": {
+  "title": "Professor Layton and the New World of Steam",
+  "image": "https://ankergames.net/uploads/poster/12-2026/professor-layton-and-the-new-world-of-steam-poster_wIjaZ7_1796897185.jpg",
+  "first_seen": "2026-12-19T21:22:13+00:00"
+ },
+ "https://ankergames.net/game/your-only-move-is-hustle": {
+  "title": "Your Only Move Is HUSTLE",
+  "image": "https://ankergames.net/uploads/poster/06-2026/your-only-move-is-hustle-poster_Dh7rtV_1781776491.jpg",
+  "first_seen": "2026-12-19T21:22:12+00:00"
+ },
+ "https://ankergames.net/game/forgetax": {
+  "title": "ForgeTax",
+  "image": "https://ankergames.net/uploads/poster/10-2026/forgetax-poster_jV1s6X_1791352281.jpg",
+  "first_seen": "2026-12-19T21:22:11+00:00"
+ },
+ "https://ankergames.net/game/tails-of-iron-2-whiskers-of-winter": {
+  "title": "Tails of Iron 2: Whiskers of Winter",
+  "image": "https://ankergames.net/uploads/poster/01-2025/VzD9yIeKbG.jpg",
+  "first_seen": "2026-12-19T21:22:10+00:00"
+ },
+ "https://ankergames.net/game/bogos-binted": {
+  "title": "Bogos Binted?",
+  "image": "https://ankergames.net/uploads/poster/04-2026/bogos-binted-poster_ML7pA3_1776856595.jpg",
+  "first_seen": "2026-12-19T21:22:09+00:00"
+ },
+ "https://ankergames.net/game/furnish-master": {
+  "title": "Furnish Master",
+  "image": "https://ankergames.net/uploads/poster/01-2025/0as37aFUs4.jpg",
+  "first_seen": "2026-12-19T21:22:08+00:00"
+ },
+ "https://ankergames.net/game/its-fine": {
+  "title": "It's Fine",
+  "image": "https://ankergames.net/uploads/poster/09-2026/its-fine-poster_wdzLv9_1790334506.jpg",
+  "first_seen": "2026-12-19T21:22:07+00:00"
+ },
+ "https://ankergames.net/game/and-roger": {
+  "title": "and Roger",
+  "image": "https://ankergames.net/uploads/poster/07-2026/and-roger-poster_E2siKD_1784289795.jpg",
+  "first_seen": "2026-12-19T21:22:06+00:00"
  }
 }
